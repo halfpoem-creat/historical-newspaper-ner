@@ -1,0 +1,14 @@
+{
+  "model": "distilbert/distilbert-base-cased",
+  "model_revision": "6ea81172465e8b0ad3fddeed32b986cdcdcffcf0",
+  "data_revision": "147f5bc3c7fb7e5c6b024a9ffd6503cd019fb9ea",
+  "max_length": 160,
+  "batch_size": 16,
+  "epochs": 8,
+  "head_lr": 0.001,
+  "encoder_lr": 0.00003,
+  "weight_decay": 0.01,
+  "seeds": [42, 43, 44],
+  "noise_levels": [0, 0.05, 0.10, 0.20],
+  "noise_seed": 2027
+}

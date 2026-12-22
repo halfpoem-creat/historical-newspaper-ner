@@ -1,0 +1,578 @@
+﻿article,type,start_word,original_ocr,perturbed_ocr,original_correct,perturbed_correct
+10033_Poole1860,LOC,2,Australia,Anstralia,True,False
+10033_Poole1860,LOC,56,LIVERPOOL,L1VERP00L,True,True
+10033_Poole1860,LOC,94,Liverpool,Liverpo0l,True,False
+10033_Poole1860,LOC,252,Liverpool,Liverpoo1,True,False
+10033_Poole1860,LOC,254,Melbourne,Me1bourue,True,False
+10033_Poole1860,LOC,316,Launceston,Launccston,True,True
+10033_Poole1860,STREET,331,orth John Street,orth Johu Street,False,True
+10033_Poole1860,BUILDING,341,Tower Buildings,T0wcr Buildings,True,False
+10033_Poole1860,LOC,344,Liverpool,Liverpoo1,True,True
+10401_Poole1860,BUILDING,79,Union Workhouse,Union Workhousc,True,False
+10401_Poole1860,LOC,82,Iliandford,Iliaudford,True,True
+10401_Poole1860,LOC,242,Wimborue,Wimb0rue,False,False
+10401_Poole1860,LOC,251,WIMBORNE,W1MBORNE,True,False
+10401_Poole1860,LOC,443,Wareham,Warcham,False,False
+10707324_Dorchester1860,LOC,232,Bournemouth,Bonrnemouth,True,True
+10707324_Dorchester1860,LOC,267,Gosport,G0sport,True,True
+10707324_Dorchester1860,LOC,294,Fort Gomer,F0rt Gomer,True,False
+10714663_Dorchester1820,BUILDING,128,Hatchets New White Hone Cellar,Hatchcts New White Hone Ce1lar,True,False
+10714663_Dorchester1820,BUILDING,149,Belle Sausage,8el1e Sausage,True,False
+10714663_Dorchester1820,LOC,152,Ludgate Hill,Lndgate Hill,True,True
+10714663_Dorchester1820,BUILDING,174,"New Whit * , Hone Cellar","New Whit * , Hone Ccllar",False,False
+10714663_Dorchester1820,LOC,187,BRISTOL,BRI5TOL,True,True
+10714663_Dorchester1820,LOC,326,BRISTOL,BRI5TOL,True,False
+10715224_Dorchester1820,BUILDING,11,Thompsons Montpellier Spas,Thompsous M0ntpellier Spas,False,False
+10715224_Dorchester1820,LOC,49,Cheltenham,Chelteuham,False,False
+10715224_Dorchester1820,LOC,81,Cheltenham,Che1tenham,True,True
+10715224_Dorchester1820,LOC,101,Cheltenham,Chelteuham,False,False
+10715224_Dorchester1820,LOC,112,Cheltenham,Che1tcnham,False,False
+10715224_Dorchester1820,BUILDING,143,St Paul ’ *,5t Paul ’ *,False,False
+10715224_Dorchester1820,LOC,148,London,Lond0n,True,False
+10715224_Dorchester1820,STREET,150,Sackville-street,Saekville-street,True,True
+10715224_Dorchester1820,LOC,152,Dublin,Dub1in,True,True
+10715224_Dorchester1820,STREET,155,Princes-street,Princes-strect,True,False
+10715224_Dorchester1820,LOC,157,Edinburgh,Edinbnrgh,True,False
+10716096_Dorchester1820,LOC,92,Dartmouth,Dartm0uth,True,False
+10716096_Dorchester1820,LOC,114,West Bay,West 8ay,True,False
+10716096_Dorchester1820,BUILDING,168,Crown Hotel,Cr0wu Hotel,True,True
+10718699_Dorchester1830,LOC,18,Dorset,Dorsct,False,False
+10718699_Dorchester1830,LOC,113,Dorchester,D0rchestcr,True,False
+10719093_Dorchester1830,LOC,0,DORSET,D0RSET,True,False
+10719093_Dorchester1830,LOC,10,Somerset,Somcrset,True,True
+10719093_Dorchester1830,LOC,20,DORS & t,D0RS & t,False,False
+10719542_Dorchester1830,LOC,0,DORSETSHIRE,DORSETSH1RE,True,True
+10719542_Dorchester1830,LOC,2,Isle of Portland,Isle of P0rtland,True,False
+10719542_Dorchester1830,LOC,72,Child Okeford,Child 0kcford,False,False
+10719542_Dorchester1830,LOC,78,Isle of Portland,1sle of P0rtlaud,True,False
+10719542_Dorchester1830,LOC,111,Winchester,Wiuchcster,True,True
+10719542_Dorchester1830,LOC,322,Guernsey,Gucrnsey,False,True
+10722018_Dorchester1830,LOC,0,DORCHESTER,D0RCHESTER,True,True
+10722018_Dorchester1830,LOC,74,Castle Cary,Castlc Cary,True,True
+10722018_Dorchester1830,LOC,136,Castle Cauy,Cast1e Cauy,True,False
+10722018_Dorchester1830,LOC,163,Wincanton,Wincantou,True,False
+10722018_Dorchester1830,BUILDING,198,Thornhill,Thoruhill,False,False
+10722018_Dorchester1830,LOC,200,Dorset,D0rset,True,False
+10722018_Dorchester1830,LOC,206,Close,C1ose,False,False
+10722018_Dorchester1830,LOC,208,Salisbury,5alisbury,True,True
+10722018_Dorchester1830,LOC,230,Close,C1ose,False,False
+10722018_Dorchester1830,LOC,232,Salisbury,Sa1isbury,True,True
+10722018_Dorchester1830,STREET,280,Mount Street,Mount 5treet,True,False
+10722018_Dorchester1830,STREET,283,Grosvenor Square,Grosvenor 5quare,True,False
+10722018_Dorchester1830,LOC,304,Candover,Caudovcr,True,False
+10722018_Dorchester1830,LOC,351,Dorchester,D0rchestcr,True,False
+10722941_Dorchester1820,STREET,30,SAINT JAMES,SA1NT JAMES,False,False
+10722941_Dorchester1820,LOC,33,SHAFTESBURY,SHAFTES8URY,True,True
+10722941_Dorchester1820,BUILDING,160,Bell Inn,Bel1 Inu,True,False
+10722941_Dorchester1820,LOC,169,Sturminsler,Sturminslcr,False,True
+10722941_Dorchester1820,BUILDING,172,Lamb Inn,Lamb 1un,True,False
+10722941_Dorchester1820,LOC,175,Hindoo,Hiud0o,False,False
+10722941_Dorchester1820,BUILDING,178,Black Horse,8lack Horse,False,False
+10722941_Dorchester1820,LOC,205,Fontbill Abbey,Fontbill Abbcy,False,False
+10722941_Dorchester1820,LOC,209,Shaftesbury,5haftesbury,False,False
+10723532_Dorchester1820,BUILDING,188,Dorset County Chnntele Office,Dorset Couuty Chnnte1e Office,False,False
+10723532_Dorchester1820,LOC,200,Poole,P00le,True,False
+10733040_Dorchester1830,LOC,47,ALLINGTON,ALL1NGTON,True,True
+10733040_Dorchester1830,LOC,50,BRIDPORT,8R1DP0RT,True,False
+10733040_Dorchester1830,LOC,52,Dorsetshire,Dorsetshirc,True,True
+10733040_Dorchester1830,STREET,415,Turnpike London Road,Turnpike L0ndon Road,False,False
+10733040_Dorchester1830,LOC,421,Bridport,8ridport,True,False
+10733040_Dorchester1830,LOC,493,Btidport,8tidport,True,False
+10733458_Dorchester1830,BUILDING,0,ROYAL HOTEL ASSEMBLY ROOMS,ROYAL HOTEL A5SEMBLY RO0MS,False,False
+10733458_Dorchester1830,LOC,193,SALISBURY,5ALISBURY,True,False
+10733458_Dorchester1830,LOC,226,Crew kerne,Crew kcrne,True,False
+10733458_Dorchester1830,LOC,229,Somerset,Somersct,True,False
+10733458_Dorchester1830,LOC,365,DORCHESTER,D0RCHESTER,True,False
+10733842_Dorchester1820,LOC,308,Somerset,5omerset,True,False
+10733842_Dorchester1820,STREET,350,Fleet Market,Flect Market,True,True
+10733842_Dorchester1820,STREET,356,Cheapside,Cheapsidc,True,False
+10733842_Dorchester1820,LOC,358,London,Lond0n,True,False
+10735591_Dorchester1820,LOC,137,Cheltenham,Cheltcuham,True,True
+10760008_Dorchester1820,LOC,58,Gibraltar,Gibra1tar,True,False
+10760008_Dorchester1820,LOC,99,Spain,Spaiu,True,True
+10760008_Dorchester1820,LOC,157,Archipelago,Archipelag0,True,False
+10760008_Dorchester1820,LOC,166,Coauaission,Coanaission,False,False
+10760008_Dorchester1820,LOC,257,Sierra Leone,5ierra Leone,True,False
+10760008_Dorchester1820,LOC,372,Plymouth,Plymonth,True,True
+10760327_Dorchester1820,LOC,3,WEYMOUTH,WEYM0UTH,True,True
+10760327_Dorchester1820,LOC,24,Weymouth,Wcymonth,True,True
+10760581_Dorchester1820,LOC,89,Sunderland,Sundcrland,False,False
+10760581_Dorchester1820,BUILDING,121,London Bridge,L0nd0u Bridge,True,False
+10760581_Dorchester1820,LOC,227,Dover,Dovcr,True,False
+10760581_Dorchester1820,LOC,365,London,Lond0n,True,False
+10760581_Dorchester1820,LOC,378,Somersetshire,Somersctshire,True,True
+10760581_Dorchester1820,LOC,382,Dorchester,Dorchcster,True,True
+10809803_Dorchester1860,LOC,227,Saint Crispin,Saiut Crispin,False,False
+10809803_Dorchester1860,LOC,232,Thorncombe,Thorucombe,True,True
+10810026_Dorchester1860,BUILDING,30,Training College,Trainiug Col1ege,True,False
+10810026_Dorchester1860,LOC,33,Exeter,Excter,True,False
+10810026_Dorchester1860,BUILDING,52,Training College,Training Col1ege,False,False
+10810710_Dorchester1860,BUILDING,44,George Hotel,Ge0rge H0tel,True,False
+10810710_Dorchester1860,LOC,301,Shepton Mallet,5hepton Ma1let,False,False
+10810933_Dorchester1860,LOC,3,Somebset,Somebsct,False,False
+10810933_Dorchester1860,LOC,21,Haselbury,Hasclbury,True,True
+10810933_Dorchester1860,LOC,201,Crewkerne,Crewkerue,True,True
+10813850_Dorchester1860,LOC,14,Solent,5olent,False,False
+10813850_Dorchester1860,LOC,62,Cherbourg,Cherbonrg,True,True
+10813850_Dorchester1860,LOC,88,London,Lond0u,True,False
+10813850_Dorchester1860,BUILDING,122,Windsor Castle,Winds0r Cast1c,False,False
+10813850_Dorchester1860,BUILDING,152,Balmoral,8almora1,False,False
+10813850_Dorchester1860,BUILDING,191,Holland-house,H0lland-housc,False,False
+10813850_Dorchester1860,LOC,193,Kensington,Kensingt0u,True,True
+10813850_Dorchester1860,STREET,283,Downing-street,Dowuing-street,True,True
+10814328_Dorchester1860,LOC,47,Swanage,Swanagc,True,True
+10814328_Dorchester1860,BUILDING,109,Masonic Hall,Masonic Ha1l,True,False
+10814328_Dorchester1860,LOC,155,London,Lond0n,False,False
+10814328_Dorchester1860,LOC,381,Newcastle,Newcast1e,True,True
+10814328_Dorchester1860,LOC,406,Cowes,Cowcs,False,False
+10814870_Dorchester1860,LOC,91,Wblborough,Wb1borough,True,False
+10815894_Dorchester1860,LOC,98,Devon,Dcvou,True,False
+10815894_Dorchester1860,LOC,169,Stoke Damerel,St0ke Damerel,False,False
+10815894_Dorchester1860,LOC,203,East Stonehouse,East Stonehonse,True,True
+10816126_Dorchester1860,LOC,33,Athelbampton,Athelbamptou,True,True
+10816126_Dorchester1860,BUILDING,49,Milton Abbey,Miltou Abbey,False,False
+10816126_Dorchester1860,LOC,81,Halstead,Ha1stead,True,True
+10846770_Dorchester1830,BUILDING,134,Pittville Pump Room,Pittvillc Pump Room,False,False
+10846770_Dorchester1830,BUILDING,235,Assembly Rooms,Asscmbly Ro0ms,True,False
+10846770_Dorchester1830,BUILDING,290,The Pitville Spa,The Pitvillc Spa,False,False
+10846770_Dorchester1830,LOC,381,West of England,Wcst of England,False,False
+10846770_Dorchester1830,LOC,392,Bristol,Bristo1,True,False
+10847537_Dorchester1830,LOC,0,INDIA,IND1A,True,False
+10847537_Dorchester1830,LOC,67,Liverpool,Liverpo0l,True,False
+10847862_Dorchester1830,LOC,73,London,Loudon,False,True
+10847862_Dorchester1830,LOC,175,Great Britain,Great Britaiu,True,False
+10847862_Dorchester1830,LOC,290,London,Londou,True,False
+10847862_Dorchester1830,STREET,304,Ave Maria Lane,Avc Maria Lane,True,False
+10847862_Dorchester1830,STREET,440,Stationers * Court,Stati0ners * C0urt,False,False
+10848083_Dorchester1830,BUILDING,0,GREYHOUND INN,GREYHOUND 1NN,False,False
+10848083_Dorchester1830,LOC,3,BLANDFORD,BLANDF0RD,True,True
+10848083_Dorchester1830,BUILDING,126,Grosvenor Arms and Bell Hotel,Grosvenor Arms aud Bcl1 Hotel,True,False
+10848083_Dorchester1830,LOC,132,Shaftesbury,5haftesbury,True,False
+10848120_Dorchester1830,STREET,40,Royal Crescent,Royal Cresceut,False,False
+10848120_Dorchester1830,LOC,190,Weymouth,Weymonth,True,True
+10848120_Dorchester1830,LOC,192,Weymouth,Weym0uth,True,True
+10860796_Dorchester1860,LOC,7,DORSET,DOR5ET,True,False
+10860796_Dorchester1860,LOC,11,SOMERSETSHIRE,5OMERSETSHIRE,True,False
+10962_Poole1860,LOC,6,POOLE,P0OLE,True,True
+10962_Poole1860,STREET,22,II01.1 .,II0l.1 .,False,False
+10962_Poole1860,LOC,29,BLACKFRIARS,8LACKFR1AR5,True,False
+11854_Poole1860,LOC,2,SICILY,SIC1LY,False,True
+11854_Poole1860,LOC,53,Palermo,Pa1crmo,True,False
+13080_Poole1860,LOC,223,POOLE,P00LE,True,False
+13080_Poole1860,LOC,225,DORSET,D0R5ET,True,True
+13809_Poole1860,LOC,4,CHANNEL ISLANDB,CHANNEL I5LANDB,False,False
+13809_Poole1860,LOC,53,Channel Islands,Chanuel Islands,True,True
+13809_Poole1860,BUILDING,64,Custom-house,Cnstom-honse,False,False
+13809_Poole1860,BUILDING,126,Custom-bouse,Cnstom-bouse,False,False
+13809_Poole1860,LOC,295,Channel Island,Channcl Islaud,True,False
+14393_Poole1860,LOC,56,Purbeck,Pnrbeek,True,True
+14393_Poole1860,LOC,58,Corte Castle,C0rte Castlc,True,False
+3426615_Manchester1860,LOC,16,Caerleon,Caerle0n,True,False
+3426615_Manchester1860,LOC,271,Berlin,Bcr1iu,True,False
+3429315_Manchester1860,LOC,9,LONDON,LOND0N,True,True
+3429315_Manchester1860,LOC,80,Zanzibar,2anzibar,True,True
+3429315_Manchester1860,BUILDING,321,Customsßaggage Warehouse,Cnstomsßaggage Warehonse,True,False
+3429315_Manchester1860,BUILDING,324,Charingcross Railway,Chariugcr0ss Rai1way,False,False
+3515987_Manchester1820,LOC,2,LONDON,LOND0N,True,True
+3515987_Manchester1820,LOC,30,Island of Terceira,Island 0f Terceira,True,False
+3515987_Manchester1820,BUILDING,148,HOUSE OF LORDS,H0U5E OF LORDS,False,False
+3515987_Manchester1820,LOC,158,Cumberland,Cumbcrland,False,False
+3515987_Manchester1820,LOC,167,Ireland,Irelaud,True,True
+3515996_Manchester1820,LOC,76,Chester—Petitions,Chestcr—Petitions,True,False
+3515996_Manchester1820,LOC,96,Chester,Chcster,True,True
+35159_Poole1860,BUILDING,219,Charborough Park,Charb0rough Park,False,False
+35159_Poole1860,LOC,290,House of Commons,Honsc of Commous,False,False
+35159_Poole1860,STREET,501,Bolton-row,Boltou-r0w,True,False
+35159_Poole1860,LOC,505,London,Loudon,True,False
+35159_Poole1860,BUILDING,508,Angel,Augel,False,False
+3516752_Manchester1820,BUILDING,32,Stanley Arms,5tanley Arms,True,True
+3516752_Manchester1820,STREET,35,Broughton Road,8rought0u R0ad,True,False
+3516752_Manchester1820,LOC,515,Salfird,Sa1fird,True,True
+3573678_Manchester1830,LOC,62,Melbourne,Me1b0urne,False,False
+3574147_Manchester1830,BUILDING,18,Cathedral,Cathcdral,False,False
+3574147_Manchester1830,BUILDING,40,Trinity College,Trinity C0l1ege,True,False
+3574147_Manchester1830,LOC,43,Dublin,Dub1in,True,True
+3574147_Manchester1830,BUILDING,52,Christs College,Christs Col1ege,False,False
+3574147_Manchester1830,BUILDING,79,Queens College,Qucens C01lege,True,False
+3574147_Manchester1830,BUILDING,91,Christs College,Christs C0l1ege,False,False
+3574147_Manchester1830,BUILDING,107,Johns College,Johus C0llege,False,False
+3574147_Manchester1830,BUILDING,118,Sidney Sussex College,Sidncy 5ussex C0llege,False,False
+3574147_Manchester1830,BUILDING,135,Johns College,Johus Col1cge,False,False
+3574147_Manchester1830,BUILDING,148,Magdalen Hall,Magda1en Hall,True,False
+3574147_Manchester1830,LOC,151,Oxford,Oxf0rd,True,False
+3574147_Manchester1830,BUILDING,161,Trinity College,Trinity Collegc,True,True
+3574147_Manchester1830,LOC,164,Dublin,Dub1in,True,True
+3574147_Manchester1830,BUILDING,175,Trinity College,Trinity Collcge,True,True
+3574147_Manchester1830,BUILDING,189,Johns College,Johns Co1lege,False,False
+3574147_Manchester1830,LOC,192,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,201,Magdalen Hall,Magdalen Ha1l,True,False
+3574147_Manchester1830,BUILDING,216,Johns College,Johns Col1ege,False,True
+3574147_Manchester1830,BUILDING,228,Pembroke College,Pcmbroke Co11cge,True,False
+3574147_Manchester1830,LOC,231,Oxford,Oxf0rd,True,False
+3574147_Manchester1830,BUILDING,242,31agdalen College,31agdalen Collcge,False,False
+3574147_Manchester1830,BUILDING,255,Cathedral Hall,Cathcdral Hall,True,False
+3574147_Manchester1830,BUILDING,267,Brazennose College,8razcnnose Collcge,False,False
+3574147_Manchester1830,BUILDING,291,Trinity College,Triuity College,True,True
+3574147_Manchester1830,LOC,294,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,299,St .,5t .,False,False
+3574147_Manchester1830,BUILDING,310,Trinity College,Trinity C01lcge,True,False
+3574147_Manchester1830,LOC,313,Dublin,Dub1iu,True,True
+3574147_Manchester1830,BUILDING,323,Trinity College,Trinity C01lege,True,False
+3574147_Manchester1830,LOC,326,Dublin,Dnblin,True,True
+3574147_Manchester1830,BUILDING,360,Johns College,Johns Co11ege,False,False
+3574147_Manchester1830,BUILDING,374,Trinity College,Trinity Collcge,True,False
+3574147_Manchester1830,BUILDING,387,Queens College,Queens Col1ege,False,False
+3574147_Manchester1830,LOC,390,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,399,Brazennose College,Brazennose Col1egc,False,False
+3574147_Manchester1830,LOC,427,Dublin,Dubliu,True,True
+3574147_Manchester1830,BUILDING,454,Trinity College,Trinity Collcgc,True,False
+3574147_Manchester1830,LOC,457,Dublin,Dnb1in,True,False
+3574147_Manchester1830,LOC,470,Oxford,Oxf0rd,True,False
+3574147_Manchester1830,BUILDING,479,Queens College,Quecns College,False,False
+3574147_Manchester1830,BUILDING,508,Trinity College,Triuity College,False,False
+3574147_Manchester1830,LOC,511,Oxford,0xford,True,False
+3574147_Manchester1830,BUILDING,534,Magdalen College,Magdalen Collegc,False,False
+3574147_Manchester1830,LOC,537,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,544,Bees,8ces,False,False
+3574147_Manchester1830,BUILDING,553,Trinity College,Triuity Collcge,True,False
+3574147_Manchester1830,LOC,556,Dublin,Dnblin,True,False
+3574147_Manchester1830,BUILDING,565,Trinity College,Triuity Col1cge,False,False
+3574147_Manchester1830,BUILDING,577,Queens College,Quceus College,False,True
+3574147_Manchester1830,LOC,580,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,604,Brasennose College,Braseunosc Collegc,False,False
+3574147_Manchester1830,BUILDING,616,Trinity College,Triuity Col1cge,False,False
+3574147_Manchester1830,BUILDING,624,Queens College,Queens Collegc,False,False
+3574147_Manchester1830,LOC,627,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,LOC,640,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,648,Bees,8ees,False,False
+3574147_Manchester1830,BUILDING,658,Christ Church,Christ Chureh,True,False
+3574147_Manchester1830,BUILDING,671,Trinity College,Trinity Collcge,True,True
+3574147_Manchester1830,LOC,674,Dublin,Dub1in,True,True
+3574147_Manchester1830,BUILDING,683,Queens College,Queeus C01legc,False,False
+3574147_Manchester1830,LOC,686,Cambridge,Cambridgc,True,True
+3574147_Manchester1830,BUILDING,710,Jesus College,Jesns Co1lcge,True,False
+3574147_Manchester1830,LOC,713,Oxford,Oxf0rd,True,False
+3574375_Manchester1830,LOC,145,Bradford,8radford,True,False
+3574375_Manchester1830,LOC,242,South Wales,South Wa1es,True,False
+3575228_Manchester1820,LOC,237,France,Franee,True,False
+3575228_Manchester1820,LOC,271,England,Eng1and,True,False
+3575228_Manchester1820,LOC,318,France,Francc,True,True
+3578799_Manchester1830,STREET,80,Downing-street,Dowuiug-street,True,True
+3578799_Manchester1830,BUILDING,341,Coven t-Garden,Coveu t-Garden,False,False
+35796_Poole1860,BUILDING,234,Club-house,C1ub-honse,False,True
+35796_Poole1860,STREET,236,Pallmall,Pallmal1,False,False
+35796_Poole1860,LOC,238,London,Loudou,True,True
+3579823_Manchester1820,LOC,14,Napoli di Romania,Nap0li di Romania,False,False
+3579823_Manchester1820,LOC,77,Petersburgh,Pctersbnrgh,True,True
+3579823_Manchester1820,LOC,99,Tuluzyn,Tnluzyn,True,True
+3579823_Manchester1820,LOC,187,Bilboa,Bilb0a,False,False
+3579823_Manchester1820,LOC,190,Burgos,Bnrgos,False,False
+3579823_Manchester1820,LOC,197,Rio de Janeiro,Rio de Janciro,False,False
+3579823_Manchester1820,LOC,234,India,1ndia,True,False
+3579823_Manchester1820,LOC,236,Sierra Leon /,Sierra Leou /,False,False
+3579879_Manchester1820,BUILDING,97,House of Commons,H0use of Commous,False,False
+3579879_Manchester1820,LOC,153,I / ondon,I / oud0n,True,False
+3579879_Manchester1820,LOC,181,North of Europe,North of Europc,False,False
+3579879_Manchester1820,LOC,186,Spain,Spaiu,True,True
+3691047_Manchester1830,LOC,170,Bath,8ath,True,False
+3691047_Manchester1830,LOC,300,Aberdona,Aberd0na,True,True
+3721457_Manchester1820,LOC,2,LONDON,L0ND0N,True,False
+3721457_Manchester1820,LOC,156,Corfu,C0rfu,True,False
+3721457_Manchester1820,LOC,199,Constantinople,C0nstantinople,True,True
+3721823_Manchester1820,LOC,3,India,1ndia,True,False
+3721823_Manchester1820,LOC,190,Sucre,5ucre,False,False
+3721823_Manchester1820,LOC,306,Greece,Grecce,True,False
+3721823_Manchester1820,LOC,325,31 issolonghi,31 issol0nghi,False,False
+3721823_Manchester1820,LOC,453,Corfu,C0rfu,False,False
+3721823_Manchester1820,LOC,455,Zante,Zaute,False,False
+3721823_Manchester1820,LOC,459,Borne,B0rne,False,False
+3721823_Manchester1820,LOC,461,Ancona,Ancoua,False,True
+3722300_Manchester1820,LOC,2,LONDON,LOND0N,True,False
+3722300_Manchester1820,LOC,223,Missolonghi,Miss0longhi,True,True
+3722300_Manchester1820,LOC,281,Salona,5alona,True,False
+3722300_Manchester1820,LOC,373,Tripolifza,Trip0lifza,True,False
+3722300_Manchester1820,LOC,404,Calavrita,Ca1avrita,True,True
+3722300_Manchester1820,LOC,495,Leondari,Le0ndari,True,True
+3722300_Manchester1820,LOC,520,Argos,Arg0s,True,False
+3722300_Manchester1820,LOC,538,Napoli di Romania,Napo1i di R0mauia,False,False
+3730619_Manchester1820,LOC,556,United Kingdom,United Kiugdom,True,False
+3817992_Manchester1860,LOC,89,Royal Oak park Grounds,Royal Oak park Grouuds,False,False
+3817992_Manchester1860,LOC,276,Carlisle,Car1isle,True,False
+3817992_Manchester1860,LOC,301,Eckington,Eekington,True,False
+3817992_Manchester1860,LOC,327,Sheffield,Shefficld,True,False
+3817992_Manchester1860,LOC,335,Sheffield,Shefficld,True,False
+3817992_Manchester1860,LOC,343,Blackburn,Blaekburn,True,False
+3817992_Manchester1860,LOC,368,Ashton,Ashtou,False,False
+3817992_Manchester1860,LOC,378,Sheffield,5heffield,True,False
+3817992_Manchester1860,LOC,387,Sheffield,5hcffield,True,False
+3896625_Manchester1830,LOC,5,A CHILL,A CH1LL,False,False
+3896625_Manchester1830,LOC,224,Achill,Achi1l,False,False
+3896625_Manchester1830,STREET,497,Bridge - ^ reet,Bridge - ^ rcct,False,False
+3897560_Manchester1830,BUILDING,65,House of Commons,House of Comm0ns,False,False
+3897560_Manchester1830,STREET,147,Downing-street,D0wning-strect,True,False
+3928542_Manchester1830,LOC,10,LIVERPOOL,L1VERPOOL,True,True
+3928542_Manchester1830,LOC,65,Ireland,1reland,True,False
+3928542_Manchester1830,LOC,76,Liverpool,Liverpoo1,True,False
+3928542_Manchester1830,LOC,250,Ireland,Irelaud,True,False
+3929048_Manchester1830,LOC,70,Manchester,Mauehester,True,False
+3929048_Manchester1830,LOC,277,Manchester,Mauchester,True,True
+3929069_Manchester1830,LOC,19,London,Londou,True,False
+3929069_Manchester1830,LOC,90,Lanarkshire,Lauarkshire,True,True
+3929069_Manchester1830,LOC,254,Great Britain,Grcat Britain,True,True
+3929069_Manchester1830,LOC,308,London,Loudon,True,False
+3979517_Manchester1860,LOC,4,London,Loud0u,True,False
+3987253_Manchester1860,LOC,22,Southampton,5onthampton,True,False
+3987253_Manchester1860,LOC,27,Sunderland,Sunder1aud,False,False
+3987253_Manchester1860,LOC,32,Ness Point,Ness Poiut,True,False
+3987253_Manchester1860,LOC,80,New York,New Y0rk,True,True
+3987253_Manchester1860,LOC,87,Atlantic,Atlantie,False,False
+3987253_Manchester1860,LOC,252,Montawk,Moutawk,True,True
+4424696_Manchester1830,LOC,52,Brussels,Brusse1s,True,False
+4424696_Manchester1830,LOC,116,Holland,Ho11and,True,True
+4431394_Manchester1860,LOC,47,COhK,C0hK,False,False
+4431394_Manchester1860,LOC,279,NORWICH,NORW1CH,True,True
+4431394_Manchester1860,LOC,406,PETERBOROUGH,PETERBOR0UGH,False,False
+4431394_Manchester1860,LOC,519,WISBECH,W1SBECH,False,False
+4436581_Manchester1860,BUILDING,27,Pauls,Pan1s,True,False
+4436581_Manchester1860,LOC,66,London,Lond0n,True,False
+4436581_Manchester1860,BUILDING,239,Hospital,H0spital,True,False
+4594353_Manchester1860,LOC,63,Russia,Rnssia,True,False
+4594353_Manchester1860,LOC,65,France,Frauce,True,False
+4594353_Manchester1860,LOC,118,Louisiana,L0uisiana,True,True
+4594353_Manchester1860,LOC,167,West Indies,West 1ndies,True,False
+4594353_Manchester1860,LOC,187,lonian Islands,louian Islands,True,True
+4594353_Manchester1860,LOC,244,France,Francc,True,False
+4595524_Manchester1860,LOC,36,Bengal,Beugal,True,True
+4595524_Manchester1860,LOC,60,Woolwich,Woo1wich,True,True
+4595524_Manchester1860,LOC,65,Shoeburyness,Sh0ebnryness,True,False
+4595524_Manchester1860,LOC,160,Woolwich,Woolwieh,True,True
+4608255_Manchester1860,BUILDING,176,Exeter Hall,Exeter Hal1,True,False
+4936380_Ashton-under-Lyne1860,STREET,316,GEORGE-STREET,GE0RGE-STREET,False,False
+4936380_Ashton-under-Lyne1860,STREET,320,Market-place,Market-placc,True,False
+4936380_Ashton-under-Lyne1860,LOC,323,ASHTON-UNDER-LYNE,ASHT0N-UNDER-LYNE,True,False
+4936380_Ashton-under-Lyne1860,STREET,500,OLD STREET,0LD STREET,False,False
+4936380_Ashton-under-Lyne1860,LOC,510,ASHTON-UNDER-LYNE,ASHT0N-UNDER-LYNE,True,False
+4937302_Ashton-under-Lyne1860,LOC,73,the County of Chester,the C0unty of Chestcr,False,False
+4937302_Ashton-under-Lyne1860,LOC,110,Chester,Chcster,True,True
+4937302_Ashton-under-Lyne1860,STREET,163,Stamford-street,Stamf0rd-street,True,True
+4937302_Ashton-under-Lyne1860,LOC,165,Stalybridge,Sta1ybridgc,True,True
+4938178_Ashton-under-Lyne1860,LOC,62,Ireland,Irc1and,True,False
+4939252_Ashton-under-Lyne1860,LOC,65,Greece,Grcece,True,True
+4939252_Ashton-under-Lyne1860,LOC,128,Greece,Grcece,True,False
+4939252_Ashton-under-Lyne1860,LOC,157,Greeee,Greece,False,True
+4939252_Ashton-under-Lyne1860,LOC,213,Greieo,Greie0,False,False
+4957755_Ashton-under-Lyne1860,LOC,75,Great Britain,Great Britaiu,True,True
+4957755_Ashton-under-Lyne1860,LOC,195,Calcutta,Calcntta,True,True
+8177509_Ashton-under-Lyne1860,LOC,16,Sardinia,Sardiuia,True,True
+8177509_Ashton-under-Lyne1860,LOC,38,Nice,Niee,True,False
+8177509_Ashton-under-Lyne1860,LOC,173,Italy,Ita1y,True,False
+8177509_Ashton-under-Lyne1860,LOC,178,France,Frauce,True,False
+8177509_Ashton-under-Lyne1860,LOC,190,Italy,1taly,True,False
+8177509_Ashton-under-Lyne1860,LOC,206,London,Lond0n,True,False
+8177526_Ashton-under-Lyne1860,LOC,26,Liverpool,Liverp0o1,True,False
+8177526_Ashton-under-Lyne1860,LOC,96,LONDON,LOND0N,True,True
+8180063_Ashton-under-Lyne1860,LOC,389,Haslingden,Haslingdeu,True,True
+8180063_Ashton-under-Lyne1860,LOC,427,Wolverhampton,W01verhampt0n,True,True
+8188651_Ashton-under-Lyne1860,STREET,199,Warringtonstreet,Warringt0ustreet,True,True
+8188651_Ashton-under-Lyne1860,STREET,201,Market Place,Market Plaee,True,False
+8188651_Ashton-under-Lyne1860,LOC,204,Ashton-under-Lyne,Ashtou-uudcr-Lyne,True,True
+8189322_Ashton-under-Lyne1860,LOC,45,Ashtonnnder-Lyne,Ashtonunder-Lyne,True,True
+8189322_Ashton-under-Lyne1860,LOC,49,county of Lancaster,c0nnty of Lancaster,False,False
+8189322_Ashton-under-Lyne1860,BUILDING,58,Pitt and Nelson Inn,Pitt and Nelson Inu,False,False
+8189322_Ashton-under-Lyne1860,LOC,111,Manor of Stayley,Man0r of Staylcy,False,False
+8189322_Ashton-under-Lyne1860,LOC,117,county of Chester,county of Chestcr,False,False
+8189322_Ashton-under-Lyne1860,LOC,181,Ashton-under-Lyne,Ashton-uudcr-Lyue,True,True
+8189322_Ashton-under-Lyne1860,BUILDING,188,Old Court House,O1d Court House,True,True
+8189322_Ashton-under-Lyne1860,LOC,218,Manor of Stayley,Manor of 5tayley,False,False
+8189322_Ashton-under-Lyne1860,LOC,251,Ashton-under-Lyne,Ashtou-under-Lync,True,True
+8201069_Ashton-under-Lyne1860,LOC,124,Cincinnati,Cincinuati,True,True
+8201069_Ashton-under-Lyne1860,LOC,143,Kentucky,Kcntueky,True,True
+8201069_Ashton-under-Lyne1860,LOC,156,Louisville,Louisvillc,True,True
+8201069_Ashton-under-Lyne1860,LOC,177,Washington,Washiugtou,True,False
+8201069_Ashton-under-Lyne1860,LOC,183,Washington,Washingt0n,False,False
+8201069_Ashton-under-Lyne1860,LOC,236,Fredericksburg,Frcdcricksburg,True,True
+8201069_Ashton-under-Lyne1860,LOC,282,Washington,Washingt0n,False,False
+8201069_Ashton-under-Lyne1860,LOC,441,Manassas,Mauassas,True,True
+8205779_Ashton-under-Lyne1860,STREET,41,Platt-street,P1att-strect,True,False
+8205779_Ashton-under-Lyne1860,LOC,187,Baguley,8aguley,True,False
+8205779_Ashton-under-Lyne1860,LOC,268,Manchester,Manehester,True,True
+8205779_Ashton-under-Lyne1860,LOC,336,Baguley,Bagu1ey,True,False
+8240457_Manchester1800,LOC,39,Spoffbrth,5poffbrth,True,False
+8240457_Manchester1800,LOC,105,Chediire,Chcdiire,False,False
+8240457_Manchester1800,LOC,126,Kitncorn,Kitncoru,True,True
+8240457_Manchester1800,LOC,133,S * ockpoit,S * 0ekpoit,False,False
+8240457_Manchester1800,LOC,154,Eerie *,Ecrie *,False,False
+8240457_Manchester1800,LOC,163,Little Bo.ton,Litt1e 8o.tou,True,False
+8240457_Manchester1800,BUILDING,181,Collegiate Church,C0llcgiate Chnrch,True,False
+8240457_Manchester1800,BUILDING,208,Collegiate Church,C0l1egiate Church,False,False
+8240457_Manchester1800,LOC,267,Ashton-under-line,Asht0u-under-line,True,True
+8240457_Manchester1800,LOC,369,London,Lond0n,True,False
+8240457_Manchester1800,LOC,454,Warrington,Warriugton,False,False
+8240457_Manchester1800,BUILDING,470,King-streit,Kiug-streit,False,False
+8240457_Manchester1800,BUILDING,490,Angel Inn,Ange1 Inn,True,True
+8240457_Manchester1800,LOC,525,Live.pool,Live.p001,True,False
+8240457_Manchester1800,LOC,542,Lcvenshulrre,Leveushulrre,True,True
+8240457_Manchester1800,LOC,579,Black horn,Black horu,True,True
+8240457_Manchester1800,LOC,587,Middlewich,Middlewieh,True,True
+8240457_Manchester1800,BUILDING,619,Crown and Anchor,Crown and Auehor,False,False
+8240457_Manchester1800,STREET,623,Hilton-streei,Hi1ton-streci,True,False
+8240523_Manchester1800,LOC,12,ZOsVDO.V,20sVD0.V,True,False
+8240523_Manchester1800,STREET,256,Downing-street,Downiug-street,True,True
+8240641_Manchester1800,LOC,27,Halliwell,Ha1liwcll,True,False
+8240641_Manchester1800,BUILDING,47,Collegiate Church,C011egiate Church,True,False
+8240641_Manchester1800,LOC,121,Sunning,5unning,True,False
+8240641_Manchester1800,LOC,123,Berkshire,Berkshirc,True,True
+8240641_Manchester1800,LOC,129,l.ondon,1.oudon,False,False
+8240641_Manchester1800,BUILDING,152,Collegiate Church,C01legiate Chnrch,True,False
+8240641_Manchester1800,LOC,164,Manchester,Manchestcr,True,True
+8240641_Manchester1800,LOC,170,Leigh,Lcigh,True,False
+8240641_Manchester1800,STREET,189,King-street,Kiug-strect,True,False
+8240641_Manchester1800,LOC,243,Navar-house,Navar-housc,False,True
+8240641_Manchester1800,LOC,267,Stockport,St0ckport,True,True
+8240641_Manchester1800,STREET,329,"Fountain - , treet","Fountain - , trect",False,False
+8240641_Manchester1800,LOC,375,Warrington,Warriugton,True,True
+8240641_Manchester1800,LOC,405,Back-lane,8aek-lanc,False,True
+8240862_Manchester1800,LOC,0,CHESTER,CHE5TER,False,False
+8240862_Manchester1800,BUILDING,22,General Post Oiuce,Geuera1 Post Oiucc,False,False
+8240862_Manchester1800,BUILDING,42,Collegiate Church,Co1legiate Chnreh,True,False
+8240862_Manchester1800,LOC,67,Preston,Prestou,True,True
+8240862_Manchester1800,BUILDING,85,Rose and Crown Inn,R0se and Crown Inn,True,True
+8240862_Manchester1800,LOC,110,Warrington,Warringt0n,True,True
+8240862_Manchester1800,LOC,159,Great Harwood,Grcat Harwood,False,True
+8240862_Manchester1800,LOC,175,Lango,Lang0,True,False
+8240862_Manchester1800,BUILDING,194,Collegiate Church,Collcgiate Church,True,False
+8240862_Manchester1800,LOC,202,Chorlton,Ch0rlton,True,True
+8240862_Manchester1800,BUILDING,216,Hough End Hall,Hough End Hal1,True,False
+8240862_Manchester1800,LOC,245,Oldham,0ldham,True,False
+8240862_Manchester1800,LOC,299,Connrstone,Connrst0ne,True,False
+8240862_Manchester1800,LOC,371,Ueansgatc,Ucansgatc,True,False
+8240881_Manchester1800,LOC,0,Manchester,Manchestcr,True,False
+8240881_Manchester1800,BUILDING,23,Collegiate Church,C01legiate Chnrch,True,False
+8240881_Manchester1800,LOC,101,Wliittmgham,W1iittmgham,True,True
+8240881_Manchester1800,LOC,148,Pcntrich,Peutrich,True,True
+8240881_Manchester1800,LOC,151,Derbyshire,Derbyshirc,True,True
+8240881_Manchester1800,LOC,180,Waingroves,Waiugroves,True,True
+8240881_Manchester1800,LOC,203,Runcorn,Rnncorn,True,True
+8240881_Manchester1800,BUILDING,210,Collegiate Church,Collegiatc Church,True,True
+8240881_Manchester1800,LOC,218,Bolton,Boltou,True,True
+8240881_Manchester1800,STREET,235,High-street,High-strcet,True,True
+8240881_Manchester1800,STREET,253,Wood-street—On,Wo0d-street—Ou,True,True
+8240881_Manchester1800,LOC,293,Pnory,Pn0ry,False,True
+8240881_Manchester1800,STREET,301,Gray ’ s Inn,Gray ’ s Inu,False,False
+8240881_Manchester1800,LOC,343,1 is-t-pool,1 is-t-p001,False,False
+8240881_Manchester1800,LOC,472,Inglewlnte,Ing1ew1nte,True,True
+8240881_Manchester1800,LOC,502,Oldham,0ldham,True,False
+8240881_Manchester1800,LOC,543,Ash borne,Ash borue,True,True
+8240881_Manchester1800,LOC,548,Mapleton,Maplcton,True,True
+8240881_Manchester1800,LOC,561,Swetenham,Sweteuham,True,True
+8240881_Manchester1800,LOC,623,Middleton Brows,Middleton 8rows,False,False
+8240881_Manchester1800,LOC,630,Lancaster,Laneastcr,True,True
+8240881_Manchester1800,BUILDING,648,Collegiate Church,Col1egiate Chureh,True,False
+8248955_Manchester1780,LOC,224,I tare wood,I tarc wood,False,False
+8248955_Manchester1780,LOC,322,Newton,Newtou,True,True
+8248955_Manchester1780,LOC,325,Mottum 111 i.oiv.di ’ udalc,Mottum l11 i.oiv.di ’ udalc,False,False
+8248955_Manchester1780,LOC,385,Holimgworth,Ho1imgworth,True,False
+8248955_Manchester1780,BUILDING,431,Houfe ot Coer - ( lion,Houfe ot C0er - ( 1ion,False,False
+8248955_Manchester1780,LOC,438,M ndl . wuh,M udl . wuh,False,False
+8253747_Manchester1800,STREET,23,Lombard-street,Lombard-strect,True,True
+8253747_Manchester1800,BUILDING,45,Hay rode-house,Hay r0de-house,False,False
+8253747_Manchester1800,LOC,59,London,Loud0u,True,False
+8253747_Manchester1800,LOC,152,Blackburn,B1ackburn,True,True
+8253747_Manchester1800,BUILDING,161,Collegiate Church,Co1legiate Church,True,True
+8253747_Manchester1800,LOC,202,Taxall,Taxal1,True,True
+8253747_Manchester1800,LOC,227,Scotland,Scot1and,True,True
+8253747_Manchester1800,LOC,249,Preston,Prcst0u,True,False
+8253747_Manchester1800,BUILDING,255,Mowbrick-hall—On,Mowbrick-hall—Ou,False,True
+8253747_Manchester1800,LOC,260,Llanfihangel Penbedw,L1anfihangel Penbedw,False,True
+8253747_Manchester1800,LOC,264,Pembrokeshire,Pembrokcshire,True,True
+8253747_Manchester1800,LOC,299,Scarhr . ugh,Scarhr . ngh,False,True
+8253747_Manchester1800,LOC,383,Newton,Newt0n,True,False
+8253747_Manchester1800,LOC,422,Scarbrough,Searbrongh,True,True
+8254675_Manchester1800,LOC,21,Harewood,Harewo0d,False,False
+8254675_Manchester1800,LOC,48,Tatton Paik,Tatt0n Paik,True,False
+8254675_Manchester1800,LOC,51,Ci eshire,Ci cshirc,True,False
+8254675_Manchester1800,LOC,140,Ashton-under-lyne,Ashton-under-1yne,True,True
+8254675_Manchester1800,LOC,157,Taunton,Tauut0n,True,False
+8254675_Manchester1800,LOC,177,Todmorden,T0dmorden,True,True
+8254675_Manchester1800,LOC,187,Rochdale,R0ehdale,True,True
+8254675_Manchester1800,LOC,200,Rochdale,Roehdalc,True,True
+8254675_Manchester1800,LOC,214,Walton,Wa1ton,True,True
+8254675_Manchester1800,LOC,217,Preston,Prcston,True,True
+8254675_Manchester1800,LOC,232,Eccles,Ecc1es,True,False
+8254675_Manchester1800,BUILDING,259,St Johns Church,St Johus Church,True,True
+8254675_Manchester1800,LOC,277,Salford,5a1ford,True,True
+8254675_Manchester1800,LOC,288,StocKport,StoeKport,True,True
+8254675_Manchester1800,LOC,308,Werneth,Werueth,True,True
+8254675_Manchester1800,LOC,323,Cheshire,Cheshirc,True,False
+8254675_Manchester1800,LOC,338,Newchurch,Newehureh,True,True
+8254675_Manchester1800,LOC,402,Brocton,Broctou,True,True
+8254675_Manchester1800,LOC,420,Ashton-underline,Ashton-underliue,True,True
+8254675_Manchester1800,LOC,444,Hartlebury Castle,Hart1ebury Castle,True,False
+8254675_Manchester1800,LOC,467,Worcester,Worecster,True,True
+8254675_Manchester1800,LOC,475,Warrington,Warringtou,True,True
+8258494_Manchester1780,LOC,30,Halifax,Ha1ifax,True,False
+8258494_Manchester1780,LOC,44,Waterford,Watcrford,True,True
+8258494_Manchester1780,LOC,66,London,Lond0n,True,True
+8258494_Manchester1780,LOC,163,"Ca - , nada","Ca - , uada",False,True
+8258494_Manchester1780,LOC,243,Quebec,Qnebec,True,False
+8258494_Manchester1780,LOC,298,Britifh Canada,Britifh Cauada,False,False
+8258494_Manchester1780,LOC,308,American States,American Statcs,True,False
+8258494_Manchester1780,LOC,344,Great Britain,Grcat Britain,True,False
+8258494_Manchester1780,LOC,381,Well-India Iflands,Well-1ndia If1ands,False,False
+8258534_Manchester1780,BUILDING,18,Kuklcef3 Hall,Kukleef3 Hall,True,True
+8258534_Manchester1780,LOC,88,Uld Trafford,U1d Trafford,True,False
+8258534_Manchester1780,BUILDING,163,Trumpet Tavern,Trumpct Tavern,False,False
+8258534_Manchester1780,STREET,169,Anns Square,Anns Sqnare,True,False
+8258534_Manchester1780,LOC,208,London,L0ndon,True,True
+8258534_Manchester1780,LOC,234,Birmingham,8irmingham,True,False
+8261191_Manchester1780,LOC,39,Nova Scotia,N0va Scotia,True,False
+8261191_Manchester1780,LOC,66,Bahamas,8ahamas,True,False
+8261191_Manchester1780,LOC,174,Mofquito Shore,Mofqnit0 5hore,False,False
+8261191_Manchester1780,LOC,181,Andros,Andr0s,True,False
+8261191_Manchester1780,LOC,190,Nova Scotia,Nova 5c0tia,True,False
+8261346_Manchester1780,LOC,15,Whitehall,Whiteha1l,False,False
+8261346_Manchester1780,BUILDING,46,Cathedral Church,Cathedral Chureh,True,False
+8261346_Manchester1780,LOC,49,Chefler,Chef1er,True,True
+8261346_Manchester1780,LOC,127,Wellmlnftcr,Wel1m1uftcr,True,False
+8261346_Manchester1780,LOC,142,Berlin,Ber1in,True,False
+8261346_Manchester1780,LOC,217,Ancona,Aneona,True,False
+8261394_Manchester1780,LOC,15,Vienna,Vicnna,True,True
+8261394_Manchester1780,LOC,66,Pelcrjturgh,Pelerjturgh,True,True
+8261394_Manchester1780,LOC,90,Crunlladt,Crnnlladt,True,True
+8261394_Manchester1780,LOC,155,Mediterranean,Meditcrranean,True,False
+8261394_Manchester1780,LOC,183,Cronfl.dr,Cr0nfl.dr,True,False
+8261958_Manchester1780,LOC,99,Great Britain,Great 8ritain,True,False
+8262430_Manchester1800,LOC,47,Sallord,Sa1lord,True,True
+8262430_Manchester1800,LOC,75,A-hI ron-under-liue,A-hI r0n-nnder-liue,False,False
+8262430_Manchester1800,LOC,93,Ho > Iey-hi | l .,Ho > Icy-hi | l .,False,False
+8262430_Manchester1800,LOC,134,London,Londou,True,True
+8262430_Manchester1800,LOC,176,Oldham,0ldham,True,True
+8262430_Manchester1800,LOC,184,Greenacres,Greenaercs,True,True
+8262430_Manchester1800,BUILDING,274,Collegiate ehureh,Collegiatc ehureh,False,False
+8262430_Manchester1800,BUILDING,316,Collegiate Church,Col1egiate Church,True,True
+8262430_Manchester1800,LOC,334,Iendleton,1cnd1eton,True,False
+8262430_Manchester1800,LOC,352,Crump-all,Crump-a1l,True,True
+8262430_Manchester1800,LOC,376,Dewsbury,Dewsbnry,True,True
+8262430_Manchester1800,LOC,383,Moor Lane,M00r Lane,False,False
+8262430_Manchester1800,LOC,387,j Gamers ill,j Gamers i11,False,False
+8262430_Manchester1800,STREET,565,Lod - - treet,Lod - - trcct,False,False
+8262430_Manchester1800,LOC,581,Liverpool,Liverp0ol,True,True
+8262430_Manchester1800,LOC,632,Oldham,0ldham,True,True
+8262430_Manchester1800,LOC,677,Liverpool,Liverpo0l,True,True
+8262430_Manchester1800,LOC,790,Leeds,Lceds,False,False
+8265581_Manchester1800,BUILDING,26,Lloyd ’ i Coffee-houfe,Lloyd ’ i C0ffec-houfc,False,False
+8265581_Manchester1800,LOC,87,Cuba,Cnba,True,False
+8265581_Manchester1800,LOC,136,Ceylon,Cey1ou,True,True
+8265581_Manchester1800,LOC,156,Colombo,C0l0mbo,True,False
+8265581_Manchester1800,LOC,182,Ceylon,Ccylon,True,False
+9144_Poole1860,LOC,150,Stoborough,5tob0r0ugh,True,False
+9144_Poole1860,LOC,158,Heston,Hest0n,False,False
+9144_Poole1860,STREET,364,Quay,Qnay,True,False
+9144_Poole1860,LOC,366,Poole,P00le,True,False
+9414_Poole1860,LOC,4,PARKSTONE,PARKST0NE,True,True
+9414_Poole1860,LOC,6,POOLE,P0OLE,True,True
+9414_Poole1860,BUILDING,19,JENNINGS WHARF,JENNING5 WHARF,False,False
+9414_Poole1860,LOC,25,BLACKFRIARS,BLACKFRIAR5,True,True
+9840_Poole1860,LOC,16,Romsey,R0mscy,True,True
+9840_Poole1860,LOC,304,Southampton,S0uthampton,True,False
+9840_Poole1860,LOC,310,Lyndhurst,Lyudhurst,True,False

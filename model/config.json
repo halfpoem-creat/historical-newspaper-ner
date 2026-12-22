@@ -1,0 +1,42 @@
+{
+  "activation": "gelu",
+  "architectures": [
+    "DistilBertForTokenClassification"
+  ],
+  "attention_dropout": 0.1,
+  "dim": 768,
+  "dropout": 0.1,
+  "dtype": "float32",
+  "hidden_dim": 3072,
+  "id2label": {
+    "0": "O",
+    "1": "B-LOC",
+    "2": "I-LOC",
+    "3": "B-STREET",
+    "4": "I-STREET",
+    "5": "B-BUILDING",
+    "6": "I-BUILDING"
+  },
+  "initializer_range": 0.02,
+  "label2id": {
+    "B-BUILDING": 5,
+    "B-LOC": 1,
+    "B-STREET": 3,
+    "I-BUILDING": 6,
+    "I-LOC": 2,
+    "I-STREET": 4,
+    "O": 0
+  },
+  "max_position_embeddings": 512,
+  "model_type": "distilbert",
+  "n_heads": 12,
+  "n_layers": 6,
+  "output_past": true,
+  "pad_token_id": 0,
+  "qa_dropout": 0.1,
+  "seq_classif_dropout": 0.2,
+  "sinusoidal_pos_embds": false,
+  "tie_weights_": true,
+  "transformers_version": "4.57.6",
+  "vocab_size": 28996
+}
