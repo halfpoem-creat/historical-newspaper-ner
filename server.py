@@ -25,15 +25,18 @@ from data_io import DATA, CONFIG, filename, SPLITS
 
 
 def read(name):
+    """读取项目文件，兼容 UTF-8 BOM，用于加载源码片段及评测结果。"""
     return (ROOT / name).read_text(encoding="utf-8-sig")
 
 
 def table(name):
+    """载入 results 目录中一份 CSV 评测表，保留原始字段名。"""
     with (ROOT / "results" / name).open(encoding="utf-8-sig", newline="") as source:
         return list(csv.DictReader(source))
 
 
 def confusion_map():
+    """从评测源码中取得已固定的字符混淆表，使界面演示沿用相同替换规则。"""
     # 只读取评测程序定义的字典常量，避免在演示时加载训练和绘图库。
     for node in ast.parse(read("benchmark.py")).body:
         if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "CONFUSIONS":
@@ -61,11 +64,14 @@ def corpus():
     return articles
 
 
-def codeblock(file, start, length):
-    """从本次运行的源文件截取片段，保留原始行号。"""
-    lines = read(file).splitlines()
-    pos = next(i for i, line in enumerate(lines) if start in line)
-    return dict(file=file, first=pos + 1, lines=lines[pos:pos + length])
+def codeblock(file, function):
+    """截取一个完整的函数定义。新增注释后，代码展示仍能覆盖函数末尾。"""
+    source = read(file)
+    node = next(
+        item for item in ast.walk(ast.parse(source))
+        if isinstance(item, ast.FunctionDef) and item.name == function
+    )
+    return dict(file=file, first=node.lineno, lines=source.splitlines()[node.lineno - 1:node.end_lineno])
 
 
 mapping = confusion_map()
@@ -80,10 +86,10 @@ info = dict(
     config=CONFIG,
     splits=SPLITS,
     code=[
-        codeblock("train.py", "def optimizer_for", 14),
-        codeblock("infer.py", "def recognize", 15),
-        codeblock("metrics.py", "def score", 16),
-        codeblock("benchmark.py", "def noisy_tests", 16),
+        codeblock("train.py", "optimizer_for"),
+        codeblock("infer.py", "recognize"),
+        codeblock("metrics.py", "score"),
+        codeblock("benchmark.py", "noisy_tests"),
     ],
 )
 lock = threading.Lock()
@@ -91,6 +97,7 @@ lock = threading.Lock()
 
 @asynccontextmanager
 async def lifespan(app):
+    """在服务启动时加载、预热 CPU 模型，所有识别请求共用此实例。"""
     import torch
     from infer import Recognizer
 
@@ -104,17 +111,20 @@ app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None
 
 
 class Request(BaseModel):
+    """识别请求的文本和干扰百分比字段。文本最长 40,000 字符。"""
     text: str = Field(max_length=40000)
     noise: int = 0
 
 
 @app.get("/api/overview")
 def overview():
+    """返回前端首屏所需的样本目录、成绩、超参数和代码片段。"""
     return info
 
 
 @app.post("/api/recognize")
 def recognize(req: Request):
+    """对输入作可选的字符替换，再返回原文坐标、识别结果及本次模型耗时。"""
     if not req.text.strip():
         raise HTTPException(422, "请先输入英文文本")
     if req.noise not in (0, 5, 10, 20):
@@ -136,6 +146,7 @@ def recognize(req: Request):
 
 @app.get("/api/context/{key}")
 def context(key: str):
+    """按档案编号返回标准词序和 BIO 标签，供错例定位使用。"""
     if key not in docs:
         raise HTTPException(404, "没有该档案")
     return dict(words=docs[key]["words"], labels=docs[key]["labels"])
@@ -154,6 +165,7 @@ if __name__ == "__main__":
     server = uvicorn.Server(uvicorn.Config(app, log_level="warning", access_log=False))
 
     def launch():
+        """等服务器完成初始化后公布地址，并按启动选项决定是否打开浏览器。"""
         while not server.started:
             time.sleep(0.1)
         print("Ready:", url, flush=True)

@@ -20,6 +20,7 @@ def punctuation_only(phrase):
 
 
 def main():
+    """在同一测试划分对照原词典与过滤词典，并报告纯标点导致的多报。"""
     train, test = load_split("train"), load_split("test")
     lookup = make_dictionary(train)
     # 重新建一个字典，不改变原始候选项和最长匹配的次序。
@@ -33,6 +34,7 @@ def main():
                 print("train", article.article_id, (start, end), phrase, kind,
                       list(zip(article.words[window], article.labels[window])))
 
+    # 对两份词典使用相同匹配规则和评测函数，隔离过滤纯标点的影响。
     for title, index in [("original", lookup), ("filtered", kept)]:
         predictions = [dictionary_predict(a.words, index) for a in test]
         false_positives = Counter()
