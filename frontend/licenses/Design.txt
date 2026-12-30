@@ -1,0 +1,4 @@
+Interface based on hhikr/endfield-ui-skill 61ec2381b6bcd81f414dfe181c9db5019812d984.
+https://github.com/hhikr/endfield-ui-skill
+terrain-engine.js and design system: PolyForm Noncommercial License 1.0.0, see Endfield-UI-LICENSE.txt.
+Saira Variable: SIL Open Font License 1.1, see Saira-OFL.txt. No game assets included.
